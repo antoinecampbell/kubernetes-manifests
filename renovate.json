@@ -16,13 +16,14 @@
         "argo-cd",
         "camunda-platform",
         "cloudflare/cloudflared",
-        "loki",
         "kube-prometheus-stack",
+        "loki",
+        "quay.io/jetstack/charts/cert-manager",
+        "reflector",
         "registry-1.docker.io/bitnamicharts/postgresql",
         "registry-1.docker.io/bitnamicharts/redis",
         "registry-1.docker.io/bitnamicharts/sealed-secrets",
-        "renovate/renovate",
-        "quay.io/jetstack/charts/cert-manager"
+        "renovate/renovate"
       ],
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "automerge": true,
