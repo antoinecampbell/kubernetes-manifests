@@ -6,7 +6,7 @@ namespace: monitoring
 helmCharts:
   - name: loki
     repo: oci://ghcr.io/grafana-community/helm-charts
-    version: 22.4.1
+    version: 22.5.0
     releaseName: loki
     namespace: monitoring
     includeCRDs: true
