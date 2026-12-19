@@ -2,6 +2,9 @@ profile: ambient
 global:
   platform: microk8s
   logAsJson: true
+meshConfig:
+  accessLogFile: /dev/stdout
+  accessLogEncoding: JSON
 resources:
   requests:
     cpu: 50m
