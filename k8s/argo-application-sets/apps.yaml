@@ -37,6 +37,9 @@ spec:
           - name: alloy
             namespace: monitoring
             path: k8s/base-infra/alloy
+          - name: istio-waypoints
+            namespace: istio-system
+            path: k8s/base-infra/istio-waypoints
   template:
     metadata:
       name: "{{.name}}"
