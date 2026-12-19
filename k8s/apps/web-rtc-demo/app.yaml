@@ -35,6 +35,7 @@ metadata:
   name: web-rtc-demo
   labels:
     app: web-rtc-demo
+    istio.io/ingress-use-waypoint: "true"
 spec:
   selector:
     app: web-rtc-demo
@@ -49,6 +50,8 @@ metadata:
   name: web-rtc-demo
   labels:
     app: web-rtc-demo
+  annotations:
+    nginx.ingress.kubernetes.io/service-upstream: "true"
 spec:
   rules:
     - host: web-rtc-demo.home-server.antoine-campbell.com
