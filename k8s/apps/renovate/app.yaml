@@ -14,7 +14,7 @@ spec:
         spec:
           containers:
             - name: renovate
-              image: renovate/renovate:45.60.5@sha256:4e8dd3eb428d263a86c5a091135463b23e78ceb05fa91ad8f965bed57daa016f
+              image: renovate/renovate:45.60.7@sha256:2fb0e4337d1151b459aee23f1e296afa8b49d06df7561ffc629305180ddcd485
               envFrom:
                 - configMapRef:
                     name: renovate-variables
